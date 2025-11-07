@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Behendigheidsspel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="high-contrast">
+
+  <h1>Behendigheidsspel</h1>
+<h2>Klik snel op het bolletje!</h2>
+  <div id="controls">
+
+    <div class="control-group">
+      <label>Speeltijd (seconden)</label><br />
+      <select id="timeSelect">
+        <option value="60">60</option>
+        <option value="45">45</option>
+        <option value="30" selected>30</option>
+        <option value="15">15</option>
+      </select>
+    </div>
+  
+    <div class="control-group">
+      <label>Speelsnelheid</label><br />
+      <label for="speedRange"><span class="speed-label">Sneller ← → Langzamer</span></label><br />
+      <input type="range" id="speedRange" min="500" max="3000" step="100" value="1000" />
+    </div>
+  
+    <button id="startBtn">Start het spel</button>
+  </div>
+  
+
+  <div id="gameInfo" style="display:none;">
+    <div id="score">Score: 0</div>
+    <div id="timer">Tijd: 30 seconden</div>
+
+    <div id="gameArea">
+      <div id="target"></div>
+    </div>
+
+    <button id="pauseBtn" style="display:inline-block;">Pauzeer</button>
+    <button id="restartBtn" style="display:none;">Speel opnieuw</button>
+  </div>
+
+  <h2>Leaderboard</h2>
+  <ol id="leaderboard"></ol>
+
+  <script src="game.js"></script>
+</body>
+</html>
